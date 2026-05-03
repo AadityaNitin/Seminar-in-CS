@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cs589-gam-ga2m-study"
+version = "0.1.0"
+description = "GAM vs GA2M InterpretML EBM study tooling"
+authors = [{ name = "Codex" }]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "interpret>=0.6.1",
+    "pandas>=2.0.0",
+    "numpy>=1.24.0",
+    "scikit-learn>=1.3.0",
+    "seaborn>=0.13.0",
+    "matplotlib>=3.8.0",
+    "joblib>=1.3.0",
+]

@@ -1,0 +1,6 @@
+rank,interaction,importance
+1,oldpeak x thal,0.0732984498238421
+2,chol x thal,0.05206802014536896
+3,chol x thalach,0.04036886443334899
+4,chol x oldpeak,0.03562401775872139
+5,age x chol,0.031809913342592956

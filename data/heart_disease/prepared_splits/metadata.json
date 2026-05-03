@@ -1,0 +1,1 @@
+{"feature_names":["age","sex","cp","trestbps","chol","fbs","restecg","thalach","exang","oldpeak","slope","ca","thal"],"target_name":"target"}
